@@ -30,3 +30,16 @@ h4 {
 }
 
 
+
+.concluida {
+	text-decoration: line-through;
+	color: #6c757d;
+}
+
+.acoes form {
+	display: inline;
+}
+
+.acoes .btn-link {
+	padding: 0 6px;
+}
